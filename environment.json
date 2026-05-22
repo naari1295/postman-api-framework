@@ -1,0 +1,25 @@
+{
+  "name": "booking api",
+  "values": [
+    {
+      "key": "fname",
+      "value": "Testers",
+      "enabled": true
+    },
+    {
+      "key": "lname",
+      "value": "Talks",
+      "enabled": true
+    },
+    {
+      "key": "b_id",
+      "value": "5993",
+      "enabled": true
+    },
+    {
+      "key": "token",
+      "value": "2bc7db2ca1c6801",
+      "enabled": true
+    }
+  ]
+}
